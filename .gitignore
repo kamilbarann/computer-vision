@@ -1,0 +1,47 @@
+# Environments, credentials and local caches
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+secrets.*
+.venv/
+.uv-cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Course handouts and input files
+_report/
+do_oddania/
+*.pdf
+*.zip
+*.zip.*
+*.tar.gz
+data/
+imgs/
+RB_students_CV_2026/
+label_yolo_csv/
+*.avi
+*.mp4
+lab05/st-gcn_act_rec_01.py
+lab07/rb_mask_dataloader_test_log.txt
+
+# Unfiltered run directories, frames, model weights and reports
+report/
+runs/
+models/
+figures/
+output/
+outputs/
+sprawdzenie/
+*.pt
+*.pth
+*.onnx
+*.npy
+*.log
+split.json
+test_predictions.csv
+**/keypoints/

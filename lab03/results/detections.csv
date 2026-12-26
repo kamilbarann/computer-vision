@@ -1,0 +1,4 @@
+view,frames,frames_with_detections,pose_detections,mean_detections_per_frame
+fisheye,1098,988,1761,1.604
+omnidirectional,1098,1097,4796,4.368
+panoramic,1098,1098,5033,4.584

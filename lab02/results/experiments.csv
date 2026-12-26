@@ -1,0 +1,5 @@
+run_name,box_weight,steps_per_epoch,epochs_run,best_epoch,best_val_iou,val_acc_at_best,last_val_iou,last_val_acc,train_time_s,device
+baseline,1.0,64,5,2,0.5059,0.1836,0.4351,0.7168,103.1,mps
+w10,10.0,64,10,9,0.7953,0.3125,0.7914,0.3184,206.1,mps
+long,1.0,256,20,20,0.8376,1.0,0.8376,1.0,1634.4,mps
+long_w10,10.0,256,7,2,0.7784,0.3887,0.7476,0.9961,570.4,mps

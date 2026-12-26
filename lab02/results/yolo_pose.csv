@@ -1,0 +1,4 @@
+model,frames_with_person_%,persons_per_frame,mean_person_conf,keypoints_found_per_person,head_found_%,arms_found_%,legs_found_%,time_ms_per_frame,frames_per_second
+yolo26n-pose,87.3,1.19,0.711,5.3,4.3,28.1,57.4,13.9,72.1
+yolo26s-pose,87.8,1.09,0.757,5.7,4.3,27.9,63.4,19.9,50.2
+yolo26m-pose,87.1,1.08,0.77,5.7,4.7,27.6,64.2,31.9,31.4
