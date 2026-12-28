@@ -23,13 +23,13 @@ The [corner detector](lab04/event_corners.py) starts with four corner estimates 
 
 Fitting the camera on 18 frames gave a reprojection RMS of **0.400 px**. On a separate set of 12 frames, the fitted model reduced pooled RMS from **0.626 to 0.512 px** relative to the nominal lens parameters. Error fell on 11 of the 12 frames. Frame 25 still exceeded one pixel with either model.
 
-![Reprojection error for nominal and calibrated camera parameters on each held-out frame. Frame 144 is the only one with a small increase.](lab04/results/reprojection.png)
+[Per-frame errors](lab04/results/reprojection.png) · [Validation measurements](lab04/results/validation.json)
 
 The [18 sets of corner coordinates](lab04/csv/) are enough to rerun the camera fit and generate the panorama maps. The [full procedure](lab04/README.md) also covers frame selection and validation.
 
 ## Action recognition
 
-Each row reports one experiment. The evaluation splits, window lengths and label sets differ, so the scores do not establish which architecture is best.
+These experiments use different evaluation splits, window lengths and label sets. Compare each model with its own baseline.
 
 | Model | Evaluation | Correct windows | Accuracy | Macro-F1 | Confusion matrix |
 |---|---|---:|---:|---:|---|
